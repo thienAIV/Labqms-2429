@@ -1,3 +1,10 @@
+### 2.6.0-rc.1
+- Cải thiện giao diện chi tiết 12 chương.
+- Thêm hướng dẫn chuẩn bị bằng chứng có thể mở/thu gọn cho từng tiêu chí.
+- Hướng dẫn gồm loại bằng chứng, 6 bước thực hiện, quy tắc đặt tên file, checklist và lỗi thường gặp.
+- Bổ sung cảnh báo tách hướng dẫn nội bộ khỏi yêu cầu pháp lý đã xác minh.
+- Tối ưu hiển thị trên điện thoại.
+
 ## Changelog
 
 ### 1.2.0-rc.4

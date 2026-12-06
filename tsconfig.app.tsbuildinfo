@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/global.d.ts","./src/main.tsx","./src/vite-env.d.ts","./src/data/chapters.ts","./src/lib/offline.ts","./src/lib/offlineQueue.ts","./src/lib/supabase.ts"],"version":"5.9.3"}
