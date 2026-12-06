@@ -1,3 +1,11 @@
+### 2.8.0-rc.1
+- Theo dõi số tài liệu và hồ sơ bắt buộc theo từng tiêu chí, hiển thị đã duyệt/tổng yêu cầu.
+- Cảnh báo đỏ khi thiếu, xanh khi đủ; chỉ bằng chứng approved và còn hiệu lực mới được tính.
+- Quản trị viên được chỉnh định mức 0-100 qua RPC bảo vệ quyền.
+- Áp dụng yêu cầu tài liệu/hồ sơ cho toàn bộ tiêu chí đã vật chất hóa trong 12 chương.
+- Tiêu chí 3.1 cấu hình mẫu 5 tài liệu và 6 hồ sơ.
+- Hiển thị dấu * và mức bắt buộc dựa trên mandatory_level đã nhập từ nguồn pháp lý.
+
 ### 2.7.0-rc.1
 - Thêm sổ đăng ký hướng dẫn theo tiêu chí có nguồn, trang và trạng thái xác minh.
 - Thí điểm đầy đủ tiêu chí 3.1: yêu cầu, cách làm, tài liệu, hồ sơ, điểm đánh giá và lỗi thường gặp.
