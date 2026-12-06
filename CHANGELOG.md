@@ -1,3 +1,9 @@
+### 2.7.0-rc.1
+- Thêm sổ đăng ký hướng dẫn theo tiêu chí có nguồn, trang và trạng thái xác minh.
+- Thí điểm đầy đủ tiêu chí 3.1: yêu cầu, cách làm, tài liệu, hồ sơ, điểm đánh giá và lỗi thường gặp.
+- Thêm nút tải riêng cho từng tài liệu/hồ sơ và liên kết vào workflow bằng chứng hiện có.
+- Không dùng hướng dẫn chưa verified để tính điểm.
+
 ### 2.6.0-rc.1
 - Cải thiện giao diện chi tiết 12 chương.
 - Thêm hướng dẫn chuẩn bị bằng chứng có thể mở/thu gọn cho từng tiêu chí.
