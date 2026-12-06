@@ -1,3 +1,10 @@
+### 2.9.0-rc.1
+- Phủ hướng dẫn và danh mục bằng chứng cho toàn bộ tiêu chí đang có trong 12 chương.
+- Yêu cầu gốc lấy từ dữ liệu QD 2429; hướng dẫn vận hành để trạng thái in_review cho tới khi người có thẩm quyền xác minh.
+- Thêm 2 nhóm tài liệu và 2 nhóm hồ sơ có nút tải cho từng tiêu chí.
+- Hoàn thiện luồng quên mật khẩu: email chuyển tới /update-password, nhập và xác nhận mật khẩu mới, sau đó đăng nhập lại.
+- Thêm Vercel SPA rewrite để đường dẫn khôi phục không trả 404.
+
 ### 2.8.0-rc.1
 - Theo dõi số tài liệu và hồ sơ bắt buộc theo từng tiêu chí, hiển thị đã duyệt/tổng yêu cầu.
 - Cảnh báo đỏ khi thiếu, xanh khi đủ; chỉ bằng chứng approved và còn hiệu lực mới được tính.
